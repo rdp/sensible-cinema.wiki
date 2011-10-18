@@ -5,3 +5,19 @@ To pinpoint where these are, start mplayer, then use page up and page down, noti
 Then use up and down arrow keys to get just before the split, then hit the '.' to advance frame by frame until you see it. example: ![mplayer_timestamp_reset.png](mplayer_timestamp_reset.png)
 
 You can see that it appears to be somewhere near the end of 1546.6 so I'd put that one at 1546.65 into your EDL.
+
+“mplayer_dvd_splits” => ["1546.65"],
+
+and if there was another one 1010 seconds after that:
+
+“mplayer_dvd_splits” => ["1546.65", "1010.00"],
+
+If you want a slightly more automated way to find splits, you could run your whole DVD through mplayer:
+
+$ mplayer -benchmark dvd://1/e: -vo null -nosound 2>&1 > output.txt
+
+let it play, then afterward, you can parse through it, and find where it resets to zero.  This will have the same precision as doing it, above.
+
+If there are “too many” resets, then you’ll probably have to give up, and grab the DVD to a file and work off of that instead, or use mplayer's "OSD" timestamps and convert those back to 29.97 fps.  See [[Understanding-Timestamps]].
+
+Ping me if you want a higher quality player made which doesn't have as many of these deficiencies.
