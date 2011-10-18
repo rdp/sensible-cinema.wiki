@@ -2,9 +2,9 @@ There are several timestamps floating around.
 
 One is the timestamp that mplayer displays.  It looks like (the red circles) ![mplayer_dvd](mplayer_timestamp.png)
 
-This is the "accurate" timestamp, though sometimes with DVD's this timestamp will magically "reset" half way [through the film](http://betterlogic.com/roger/2011/01/mplayer-counter-resets-while-playing-a-dvd/).
+This is the "accurate" timestamp, though sometimes with DVD's this timestamp will magically "reset" half way through the film.  See [[detecting mplayer dvd reset times]].
 
-This timestamp is the accurate "29.97" fps.
+This timestamp is the "accurate" "29.97" fps.
 
 Another timestamp is the "OSD" (on screen display) timestamp of mplayer.  Which also happens to be the same as the one used by your hardware DVD player/commercial DVD software players.
 
