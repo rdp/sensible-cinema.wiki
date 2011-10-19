@@ -8,16 +8,16 @@ You can see that it appears to be somewhere near the end of 1546.6 so I'd put th
 
 “mplayer_dvd_splits” => ["1546.65"],
 
-and if there was another one 1010 seconds after that:
+and if there was another one 1010 seconds after that (so occurring at second 2556, in the movie), add it like this:
 
-“mplayer_dvd_splits” => ["1546.65", "1010.00"],
+“mplayer_dvd_splits” => ["1546.65", "1010.00"], # non additive, just put it in as it is displayed in mplayer's console
 
 If you want a slightly more automated way to find splits, you could run your whole DVD through mplayer:
 
 $ mplayer -benchmark dvd://1/e: -vo null -nosound 2>&1 > output.txt
 
-let it play, then afterward, you can parse through it, and find where it resets to zero.  This will have the same precision as doing it, above.
+let it play, then afterward, you can parse through output.txt to find places where it resets to zero.  This will have the same precision as doing, above, but may be more convenient.
 
-If there are “too many” resets, then you’ll probably have to give up, and grab the DVD to a file and work off of that instead, or use mplayer's "OSD" timestamps and convert those back to 29.97 fps.  See [[Understanding-Timestamps]].
+If there are “too many” resets, then you’ll probably have to give up, and grab the DVD to a file and work off of that instead, or you could use mplayer's "OSD" timestamps (or another commercial player's timestamps) and convert those back to 29.97 fps.  See [[Understanding-Timestamps]] for details on conversion.
 
-Ping me if you want a higher quality player made which doesn't have as many of these deficiencies.
+Ping me if you want a higher quality player made which doesn't have as many of these deficiencies as mplayer does.
