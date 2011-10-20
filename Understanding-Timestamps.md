@@ -6,14 +6,14 @@ This is the most "accurate" timestamp, though sometimes when playing DVD's with 
 
 This timestamp is the "accurate" and is in "29.97" fps.
 
-Another timestamp is the "OSD" (on screen display) timestamp of mplayer.  Which also happens to be the same as the one used by your hardware DVD player/commercial DVD software players.
+Another timestamp is the "OSD" (on screen display) timestamp of mplayer.  Which also happens to be the same as the one used by your hardware DVD player/commercial DVD software players.  For example:
 
 ![mplayer_dvd](mplayer_osd.png)
 
-In order to get this to display in windows, run mplayer like <code>mplayer.exe -font c:\windows\fonts\arial.ttf  -osdlevel 1  -osd-fractions 1</code> and then hit the "o" key once it starts playing.
+In order to get the OSD to display in mplayer in windows, run mplayer like <code>mplayer.exe -font c:\windows\fonts\arial.ttf -osdlevel 1 -osd-fractions 1</code> and then hit the "o" key once it starts playing.
 
-This timestamp is actually slightly off.  It's in 30 fps, when the real movie is really in 29.97 fps.
-So you basically have to convert it to 29.97 fps.  Otherwise at the end of a 2 hour movie, your timestamps will be like 8 seconds off, definitely not accurate enough to pinpoint anything.
+This timestamp is actually slightly off.  It's in 30 fps, when the movie is really in 29.97 fps.
+So you basically have to convert it to 29.97 fps.  Otherwise at the end of a 2 hour movie, your timestamps will be like 8 seconds off, definitely not accurate enough to pinpoint anything.  In this case, click on the "convert 30 to 29.97 fps" button, enter 7.44 (for 7.44 seconds, or enter 0:00:07.44), and hit enter to get the "accurate" timestamp, which is 7.45 seconds.
 
 Hardware players are a bit tricky, though.  Some of them will calculate and display time "since the last seek occurred" so if you watch a movie from beginning to end, they *will* display the right timestamp.  But if you ever seek once, then you're hosed and it will be off from then on.  Typically they are display the 30 fps timestamp.
 
