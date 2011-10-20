@@ -2,9 +2,9 @@ There are several timestamps floating around.
 
 One is the timestamp that mplayer displays.  It looks like (the red circles) ![mplayer_dvd](mplayer_timestamp.png)
 
-This is the "accurate" timestamp, though sometimes with DVD's this timestamp will magically "reset" half way through the film.  See [[detecting mplayer dvd reset times]].
+This is the most "accurate" timestamp, though sometimes when playing DVD's with mplayer this timestamp will magically "reset" itself half way through the film.  See [[detecting mplayer dvd reset times]].
 
-This timestamp is the "accurate" "29.97" fps.
+This timestamp is the "accurate" and is in "29.97" fps.
 
 Another timestamp is the "OSD" (on screen display) timestamp of mplayer.  Which also happens to be the same as the one used by your hardware DVD player/commercial DVD software players.
 
@@ -15,4 +15,10 @@ In order to get this to display in windows, run mplayer like <code>mplayer.exe -
 This timestamp is actually slightly off.  It's in 30 fps, when the real movie is really in 29.97 fps.
 So you basically have to convert it to 29.97 fps.  Otherwise at the end of a 2 hour movie, your timestamps will be like 8 seconds off, definitely not accurate enough to pinpoint anything.
 
-Hardware players are a bit tricky, though.  Some of them will calculate and display time "since the last seek occurred" so if you watch a movie from beginning to end, they *will* display the right timestamp.  But if you ever seek once, then you're hosed and it will be off from then on.  Typically they are in 30 fps.
+Hardware players are a bit tricky, though.  Some of them will calculate and display time "since the last seek occurred" so if you watch a movie from beginning to end, they *will* display the right timestamp.  But if you ever seek once, then you're hosed and it will be off from then on.  Typically they are display the 30 fps timestamp.
+
+Sensible Cinema assumes that timestamps are relative to the DVD, and in 29.97 fps. Sometimes people will want to edit a file instead, if they want a more permanent change to their video.  In this case one has to coordinate between the two (DVD and file).  What happens is that in the DVD itself, the video will sometimes start at, say, 0.3s (I don't know why, but that's what it does).  This means that if you have a file version of that DVD, it will be off by 0.3s.  So accomodate for this, in the EDL you can note the DVD's starting offset, ex:
+
+ "dvd_start_offset" => "0.28"
+
+You can get the number here by clicking the "display information about current DVD" button. 
