@@ -39,3 +39,11 @@ Sensible Cinema assumes that timestamps are relative to the DVD, and in 29.97 fp
  "dvd_start_offset" => "0.28"
 
 You can get the number here by clicking the "display information about current DVD" button. 
+
+## Higher Precision
+
+If you want highest precision, I would recommend "grabbing" your title to hard drive, setting
+
+ "dvd_start_offset" => "0.28"
+
+temporarily to zero, and then using the "Show options with local intermediary file" which allows you to add edits and test them, from that file.  This way you can get razor-sharp precision.  When you're done, you can submit the EDL as-is.  Eventually though somebody should lookup the dvd_start_offset, and modify all the starting times by adding that much to them, so that people can watch the DVD (straight) edited, as well.  Though since the default playback is so generous with timing, you might not even have to do that (it adds a full second to the start of each edit, currently, just in case, since mplayer has poor response sometimes to EDL's).
