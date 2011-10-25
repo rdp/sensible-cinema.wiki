@@ -12,9 +12,9 @@ and if there was another one 1010 seconds after that (so occurring at second 255
 
 “mplayer_dvd_splits” => ["1546.65", "1010.00"], # non additive, just put it in as it is displayed in mplayer's console
 
-If you want a slightly more automated way to find splits, you could run your whole DVD through mplayer:
+If you want a slightly more automated way to find splits, you could run your whole DVD through mplayer (dvd drive d, title 1):
 
-$ mplayer -benchmark dvdnav://1/e: -vo null -nosound 2>&1 > output.txt
+$ mplayer -benchmark dvdnav://1/d: -vo null 2>&1 > output.txt
 
 let it play, then afterward, you can parse through output.txt to find places where it resets to zero.  This will have the same precision as doing, above, but may be more convenient.
 
