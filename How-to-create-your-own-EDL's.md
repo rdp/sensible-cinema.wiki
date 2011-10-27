@@ -49,7 +49,7 @@ A few pointers:
 
   Some other helper programs like SubtitleEdit (windows) or jubler (multi-platform) might help with synchronizing the subtitles, 
 
-*  You can also generate your own (super accurate) subtitle .srt file by using 
+*  You can also generate your own (super accurate) subtitle .srt file from a DVD by using https://sourceforge.net/projects/guliverkli/files/VSRip (windows)
 * You can make several different "edit lists" per DVD, using different filenames.
     For example one might take out all profanity, and a second take out profanity and also remove all violence, or whatever.
     Basically different levels :)
