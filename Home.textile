@@ -1,3 +1,4 @@
 Welcome!
 
-See its list of : [[_pages]].
+[[Understanding Timestamps]] is a how to for timestamps for creating your own EDL's
+[[Detecting mplayer dvd reset times]] describes how to discover DVD timestamp resets, used in the above.
