@@ -1,4 +1,6 @@
-Welcome!
+Welcome to the Sensible Cinema wiki.
+
+The main page can be found "here":http://rogerdpack.t28.net/sensible-cinema/
 
 [[How-to-create-your-own-EDL's]] Is the how to for creating EDL's
 [[Understanding Timestamps]] describes the various players with their (sometimes slightly different) timestamps
