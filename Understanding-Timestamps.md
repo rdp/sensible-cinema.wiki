@@ -15,11 +15,7 @@ In order to get the OSD to display in mplayer in windows, run mplayer like <code
 
 This timestamp is actually barely off.  It's in 30 fps, when the movie is really in 29.97 fps.
 So you basically have to convert it to 29.97 fps.  Otherwise at the end of a 2 hour movie, your timestamps will be like 8 seconds off, definitely not accurate enough to pinpoint anything.  In this case, click on the "convert 30 to 29.97 fps" button, enter 7.44 (for 7.44 seconds, or enter 0:00:07.44), and hit enter to get the "accurate" timestamp, which is 7.45 seconds.
-Also note that mplayer OSD has a bug where sometimes it is 1s too low.  If your decimal place is from .00 to somewhere around .64 to .85'ish, then the second digit might be one too low.  Double check it by hitting the '.' key to go forward a second or so, and make sure the timestamp doesn't reset.
-
-You don't actually "need" to use the OSD and convert it to 29.97.  If you had an mplayer_dvd_split at say second "1010" and noticed something you wanted to mute when mplayer's timestamp is say "600" past that marker, then you could just use addition to enter a marker like
-
-"1610.0", "1615.0", "profanity" # 1010 + 600, so this is the real timestamp, where it's at.
+Also note that mplayer OSD has a bug where anything past the decimal point is off.  Use [mplayer-edl](https://sourceforge.net/projects/mplayer-edl/files/) version instead, which has slightly better accuracy.
 
 Hardware players are a bit tricky, though.  Some of them will calculate and display time "since the last seek occurred" so if you watch a movie from beginning to end, they *will* display the right timestamp.  But if you ever seek once, then you're hosed and it will be off from then on.  Typically they are display the 30 fps timestamp.
 
