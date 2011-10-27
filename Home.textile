@@ -3,3 +3,5 @@ Welcome!
 [[How-to-create-your-own-EDL's]] Is the how to for creating EDL's
 [[Understanding Timestamps]] describes the various players with their (sometimes slightly different) timestamps
 [[Detecting mplayer dvd reset times]] describes how to discover DVD timestamp resets, used in the above.
+
+See also more "documentation":https://github.com/rdp/sensible-cinema/blob/master/documentation
