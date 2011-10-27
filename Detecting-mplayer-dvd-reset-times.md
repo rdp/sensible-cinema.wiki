@@ -31,3 +31,7 @@ and want to mute from say second 1550 to 1555, enter it as
 Also if you wanted to mute say from 2600 to 2605, it would be entered as.
 
 "2600.0", "2605.0", "profanity" # same thing, use the full timestamps in the EDL.  Or you could do 1:30:45 syntax, same thing.
+
+If you had an mplayer_dvd_split at say second "1010" and noticed something you wanted to mute when mplayer's timestamp is say "600" past that marker, then you could just use addition to enter a marker like
+
+"1610.0", "1615.0", "profanity" # 1010 + 600, so this is the real timestamp, where it's at.
