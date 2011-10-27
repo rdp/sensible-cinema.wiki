@@ -8,16 +8,26 @@ You can see that it appears to be somewhere near the end of 1546.6 so I'd put th
 
 “mplayer_dvd_splits” => ["1546.65"],
 
-and if there was another one 1010 seconds after that (so occurring at second 2556, in the movie), add it like this:
+and if there was another splits exactly 1010 seconds after that (so occurring at second 2556, in the movie), add it like this to the EDL:
 
-“mplayer_dvd_splits” => ["1546.65", "1010.00"], # non additive, just put it in as it is displayed in mplayer's console
+“mplayer_dvd_splits” => ["1546.65", "1010.00"], # it's non additive, so just put it in as it is displayed in mplayer's console output
 
 If you want a slightly more automated way to find splits, you could run your whole DVD through mplayer (dvd drive d, title 1):
 
-$ mplayer -benchmark dvdnav://1/d: -vo null 2>&1 > output.txt
+$ mplayer -benchmark dvdnav://1/d: 2>&1 > output.txt
 
-let it play, then afterward, you can parse through output.txt to find places where it resets to zero.  This will have the same precision as doing, above, but may be more convenient.
+let it play, then afterward, you can parse through output.txt to find places where it resets to zero.  This will have the same precision as doing, above, but may be more convenient.  You probably want to add 0.04s to the resultant "last" timestamp, per split.
 
-If there are “too many” resets, then you’ll probably have to give up, and grab the DVD to a file and work off of that instead, or you could use mplayer's "OSD" timestamps (or another commercial player's timestamps) and convert those back to 29.97 fps.  See [[Understanding-Timestamps]] for details on conversion.
+If the DVD has “too many” resets, then you’ll probably just have to give up, and grab the DVD to a file and work off of that instead, or you could use mplayer's "OSD" timestamps (or another commercial player's timestamps) and convert those back to 29.97 fps.  See [[Understanding-Timestamps]] for details on conversion.
 
-Ping me if you want a higher quality player made which doesn't have as many of these deficiencies as mplayer does.
+NB that if you have splits like this,
+
+“mplayer_dvd_splits” => ["1546.65", "1010.00"]
+
+and want to mute from say second 1550 to 1555, enter it as
+
+"1550.0", "1555.0", "profanity" # enter it as  "real" time value, not "3.45", "8.45" as mplayer treats it, it will be munged and become that way when the EDL file is created.
+
+Also if you wanted to mute say from 2600 to 2605, it would be entered as.
+
+"2600.0", "2605.0", "profanity" # same thing, use the full timestamps in the EDL.  Or you could do 1:30:45 syntax, same thing.
