@@ -14,21 +14,24 @@ Another timestamp is the "OSD" (on screen display) timestamp of mplayer.  Which 
 In order to get the OSD to display in mplayer in windows, run mplayer like <code>mplayer.exe -font c:\windows\fonts\arial.ttf -osdlevel 1 -osd-fractions 1</code> and then hit the "o" key once it starts playing.
 
 This timestamp is actually barely off.  It's in 30 fps, when the movie is really in 29.97 fps.
-So you basically have to convert it to 29.97 fps.  Otherwise at the end of a 2 hour movie, your timestamps will be like 8 seconds off, definitely not accurate enough to pinpoint anything.  In this case, click on the "convert 30 to 29.97 fps" button, enter 7.44 (for 7.44 seconds, or enter 0:00:07.44), and hit enter to get the "accurate" timestamp, which is 7.45 seconds.
+So you basically have to convert it to 29.97 fps to use it.  Otherwise at the end of a 2 hour movie, your timestamps will be like 8 seconds off, definitely not accurate enough.  In this case, click on the "convert 30 to 29.97 fps" button, enter 7 (for 7 seconds, or enter 0:00:07.0), to get the "accurate" timestamp, which is 7.01 seconds.
 Also note that mplayer OSD has a bug where anything past the decimal point is off.  Use [mplayer-edl](https://sourceforge.net/projects/mplayer-edl/files/) version instead, which has slightly better accuracy.
+Also note that typically the OSD is about 0.2 seconds "late" so you should subtract that off it, too.  Again, use Use [mplayer-edl](https://sourceforge.net/projects/mplayer-edl/files/) version instead to be able to just use the timestamps.  Ping me if you want instructions on how to use it in Linux/OS X.
 
-Hardware players are a bit tricky, though.  Some of them will calculate and display time "since the last seek occurred" so if you watch a movie from beginning to end, they *will* display the right timestamp.  But if you ever seek once, then you're hosed and it will be off from then on.  Typically they are display the 30 fps timestamp.
+Hardware players are a bit tricky, though.  Some of them will calculate and display time "since the last seek occurred" so if you watch a movie straight from beginning to end, they *will* display the 29.97 fps total time.  But if you ever seek once, you're hosed and it will reset to the 30 fps time.  Typically most display the 30 fps timestamp all the way through.  So timestamps you get from your DVD player will need to be converted to 29.97 fps.
 
-Sensible Cinema assumes that timestamps are relative to the DVD, and in 29.97 fps. Sometimes people will want to edit a file instead, if they want a more permanent change to their video.  In this case one has to coordinate between the two (DVD and file).  What happens is that in the DVD itself, the video will sometimes start at, say, 0.3s (I don't know why, but that's what it does).  This means that if you have a file version of that DVD, it will be off by 0.3s.  So accomodate for this, in the EDL you can note the DVD's starting offset, ex:
+Sensible Cinema assumes that timestamps are relative to the start of the DVD's mpeg stream, and in 29.97 fps. Sometimes people will want to perform edits on a file instead.  In this case one has to coordinate between the two (DVD and file).  What happens is that in the DVD itself, the mpeg video will sometimes begin at, say, its timestamp 0.28s (I don't know why, but that's what it does).  This means that if you have a file version of DVD, its timestamps will be off by 0.3s.  So accomodate for this discrepancy, in the EDL you can note the DVD's starting offset, ex:
 
  "dvd_start_offset" => "0.28"
 
-You can get the number here by clicking the "display information about current DVD" button. 
+You can get the number to put here via the "display information about current DVD" button. 
 
 ## Higher Precision
 
 If you want highest precision, I would recommend "grabbing" your title to hard drive, setting
 
- "dvd_start_offset" => "0.28"
+ "dvd_start_offset" => "0.00"
 
-temporarily to zero, and then using the "Show options with local intermediary file" which allows you to add edits and test them, from that file.  This way you can get razor-sharp precision.  When you're done, you can submit the EDL as-is.  Eventually though somebody should lookup the dvd_start_offset, and modify all the starting times by adding that much to them, so that people can watch the DVD (straight) edited, as well.  Though since the default playback is so generous with timing, you might not even have to do that (it adds a full second to the start of each edit, currently, just in case, since mplayer has poor response sometimes to EDL's).
+(set it temporarily to zero), and then using the "Show options with local intermediary file" button which allows you to add edits and test them, on that file.  This way you can get razor-sharp precision, since there is no wish-washy stuff, like mplayer's EDL's have.  Eventually someon should probably lookup the correct dvd_start_offset, and then add that much time to all the starting/ending times, so that people can also watch the DVD (straight) edited, as well.  Since the default playback is so generous with its timing (it adds a large buffer around each edit list entry), you might not even have to do that (it adds a full second to the start of each edit, currently, just in case, since mplayer has poor response sometimes to EDL's).
+
+Please, after you're done with any EDL, submit/upload it to us so others can share/benefit from it.
