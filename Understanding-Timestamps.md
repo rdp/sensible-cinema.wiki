@@ -6,17 +6,6 @@ This is the most "accurate" timestamp, though sometimes when playing DVD's with 
 
 This timestamp is "accurate" and is in "29.97" fps.
 
-NB that if you have splits like this,
-
-“mplayer_dvd_splits” => ["1546.65", "1010.00"]
-
-and want to mute from say second 1550 to 1555, enter it as
-
-"1550.0", "1555.0", "profanity" # it should be its "real" time value, not "3.45", "8.45" as mplayer treats it, it will be munged and become that way when the EDL file is created.  
-
-Also if you wanted to mute say from 2600 to 2605, it would be entered as.
-
-"2600.0", "2605.0", "profanity" # same thing, use the full time in the EDL.  Or you could do 1:30:45 type syntax for the timestamps.
 
 Another timestamp is the "OSD" (on screen display) timestamp of mplayer.  Which also happens to be the same as the one used by most (I assume all) hardware DVD players/commercial software DVD players (never use VLC BTW, it has totally off timestamps).  For example:
 
