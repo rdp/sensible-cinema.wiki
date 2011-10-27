@@ -6,7 +6,6 @@ This is the most "accurate" timestamp, though sometimes when playing DVD's with 
 
 This timestamp is "accurate" and is in "29.97" fps.
 
-
 Another timestamp is the "OSD" (on screen display) timestamp of mplayer.  Which also happens to be the same as the one used by most (I assume all) hardware DVD players/commercial software DVD players (never use VLC BTW, it has totally off timestamps).  For example:
 
 ![mplayer_dvd](mplayer_osd.png)
@@ -17,6 +16,10 @@ This timestamp is actually barely off.  It's in 30 fps, when the movie is really
 So you basically have to convert it to 29.97 fps to use it.  Otherwise at the end of a 2 hour movie, your timestamps will be like 8 seconds off, definitely not accurate enough.  In this case, click on the "convert 30 to 29.97 fps" button, enter 7 (for 7 seconds, or enter 0:00:07.0), to get the "accurate" timestamp, which is 7.01 seconds.
 Also note that mplayer OSD has a bug where anything past the decimal point is off.  Use [mplayer-edl](https://sourceforge.net/projects/mplayer-edl/files/) version instead, which has slightly better accuracy.
 Also note that typically the OSD is about 0.2 seconds "late" so you should subtract that off it, too.  Again, use Use [mplayer-edl](https://sourceforge.net/projects/mplayer-edl/files/) version instead to be able to just use the timestamps.  Ping me if you want instructions on how to use it in Linux/OS X.
+
+Here is an image of the mplayer-edl play that tries to accomodate for these weirdnesses:
+
+![edl_high_accurate](edl_high_accurate.png)
 
 Hardware players are a bit tricky, though.  Some of them will calculate and display time "since the last seek occurred" so if you watch a movie straight from beginning to end, they *will* display the 29.97 fps total time.  But if you ever seek once, you're hosed and it will reset to the 30 fps time.  Typically most display the 30 fps timestamp all the way through.  So timestamps you get from your DVD player will need to be converted to 29.97 fps.
 
