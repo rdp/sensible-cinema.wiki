@@ -31,8 +31,7 @@ then use the "advanced create" mode and have it parse the subtitle for profaniti
 Current problem with that button is that it's not super user friendly yet (hopes to be at some point), 
 requiring you to copy and paste values very carefully,
 and also when you synchronize the .srt file you can't actually do that easily with some DVD's that have a timestamp reset
-
-https://github.com/rdp/sensible-cinema/wiki/Detecting-mplayer-dvd-reset-times
+[[Detecting-mplayer-dvd-reset-times]]
 
 You can probably use the mplayer-edl-friendly player to coordinate the timestamps.
 
@@ -43,11 +42,9 @@ For the rest of the buttons, just "mouse over"/"hover over" them for full descri
 After you're done, you can submit your new edit list to us at sensible cinema
 (so others can use it later) by using the Upload button and sending an attachment, or send an attachment to rogerdpack@gmail.com
 
-If you want to understand timestamps more, see also https://github.com/rdp/sensible-cinema/wiki/Understanding-Timestamps
+If you want to understand timestamps more, see also [[Understanding Timestamps]]
 
 A few pointers:
-
-  Some other helper programs like SubtitleEdit (windows) or jubler (multi-platform) might help with synchronizing the subtitles, 
 
 *  You can also generate your own (super accurate) subtitle .srt file from a DVD by using https://sourceforge.net/projects/guliverkli/files/VSRip (windows)
 * You can make several different "edit lists" per DVD, using different filenames.
