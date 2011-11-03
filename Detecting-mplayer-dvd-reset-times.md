@@ -24,16 +24,16 @@ NB that if you have splits like this,
 
 “mplayer_dvd_splits” => ["1546.65", "1010.00"]
 
-and want to mute from say second 1550 to 1555, enter it as
+and want to mute from say second "5 after the split to second 10 after the split", use addition to enter it as
 
-"1550.0", "1555.0", "profanity" # enter it as  "real" time value, not "3.45", "8.45" as mplayer treats it, it will be munged and become that way when the EDL file is created.
+"1551.65", "1556.65", "profanity" # -- enter it as "real" time value, not "5.00", "10.00" as mplayer's console displays  it. When you play it back it will be munged back to 5.0 and 10.0 (with some buffering, so in reality, it becomes 4.0 and 11.0) when the EDL file is created.
 
 Also if you wanted to mute say from 2600 to 2605, it would be entered as.
 
-"2600.0", "2605.0", "profanity" # same thing, use the full timestamps in the EDL.  Or you could do 1:30:45 syntax, same thing.
+"2600.0", "2605.0", "profanity" # same as above, use the full timestamps in the EDL.  Or you could do 1:30:45 syntax.
 
 If you had an mplayer_dvd_split at say second "1010" and noticed something you wanted to mute when mplayer's timestamp is say "600" past that marker, then you could just use addition to enter a marker like
 
 "1610.0", "1615.0", "profanity" # 1010 + 600, so this is the real timestamp, where it's at.
 
-The mplayer-edl version also helps you not have to do all the addition by attempting to just use the DVD's playback time for its on-screen-display, which might be useful.  See the other pages here.
+The mplayer-edl version also helps you not have to do all the addition by using the DVD's playback time for its on-screen-display, which might be useful.  See [[Understanding-Timestamps]].
