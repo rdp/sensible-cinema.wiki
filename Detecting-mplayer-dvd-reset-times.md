@@ -37,3 +37,5 @@ If you had an mplayer_dvd_split at say second "1010" and noticed something you w
 "1610.0", "1615.0", "profanity" # 1010 + 600, so this is the real timestamp, where it's at.
 
 The mplayer-edl version also helps you not have to do all the addition by using the DVD's playback time for its on-screen-display, which might be useful.  See [[Understanding-Timestamps]].
+
+Also I noticed a <cough> fatal flaw in the way mplayer does it's EDL's--if you get past an mpeg PTS "reset" then it doesn't reset the EDL...so for now if you pass any mpeg reset, you need to seek "anywhere" at least once (left arrow key works), after you've passed each reset, in order for it to work. Oops.  But if you play a file edited it "should" work ok today.
