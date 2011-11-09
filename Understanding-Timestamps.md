@@ -1,4 +1,4 @@
-There are several timestamps floating around.
+There are several different timestamps floating around.
 
 One is the timestamp that mplayer displays.  It looks like (the red circles) ![mplayer_dvd](mplayer_timestamp.png)
 
@@ -31,10 +31,12 @@ You can get the number to put here via the "display information about current DV
 
 ## Higher Precision
 
-If you want highest precision, I would recommend "grabbing" your title to your hard drive somehow, setting
+If you want highest precision, one way is by doing "file-based" editing.  "Grab" your title to your hard drive somehow, then set
 
  "dvd_start_offset" => "0.00"
 
-(set it temporarily to zero--typically SC subtracts this number from each edit, but since you're using it to edit with, you probably just want it straight), and then using the "Show options with local intermediary file" button which allows you to add edits and test them, on that file.  This way you can get razor-sharp precision, since there is no wish-washy stuff, like mplayer's EDL's have.  Eventually someone should probably lookup the correct dvd_start_offset, and then add that much time to all the starting/ending times, so that people can also watch the DVD (straight) edited, as well.  Since the default playback is so generous with its timing (it adds a large buffer around each edit list entry), you might not even have to do that (it adds a full second to the start of each edit, currently, just in case, since mplayer has poor response sometimes to EDL's).
+(temporarily to zero--typically SC subtracts this number from each edit, but since you're using it to edit with, you probably just want it straight), and then using the "Show options with local intermediary file" button which allows you to add edits and test them, on that file.  This way you can get razor-sharp precision, since there is no wish-washy stuff, like mplayer's EDL's have.  Eventually someone should probably lookup the correct dvd_start_offset, and then add that much time to all the starting/ending times, so that people can also watch the DVD (straight) edited, as well.  Since the default playback is so generous with its timing (it adds a large buffer around each edit list entry), you might not even have to do that (it adds a full second to the start of each edit, currently, just in case, since mplayer has poor response sometimes to EDL's).
 
-Please, after you're done with any EDL, submit/upload it to us so others can share/benefit from it.
+Another way for "good precision" is to use the OSD that says "mplayer-high-accuracy" then use the '.' key to step frame by frame through your "questionable" scene to detect exactly when things start and end.
+
+After you're done with an EDL, submit/upload it to us so others can share/benefit from it :)
