@@ -31,6 +31,8 @@ You can get the number to put here via the "display information about current DV
 
 ## Higher Precision
 
+One way to obtain higher precision is to enable the OSD (on screen display), then, when you get to a part you want to edit, move it into slow motion, or use the '.' key to advance it frame by frame and pinpoint problems.  Remember you'll probably want your edit to "start" the frame before the "problem" point, so that when it plays back it will catch it right, so subtract a frame's worth of time, about 0.04s.
+
 If you want highest precision, one way is by doing "file-based" editing.  "Grab" your title to your hard drive somehow, then set
 
  "dvd_start_offset" => "0.00"
