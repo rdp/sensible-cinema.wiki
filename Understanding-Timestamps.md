@@ -21,8 +21,15 @@ So it turns out that just being in 30 fps isn't the only place that DVD timing i
 ### DVD seeking ###
 For those curious, mplayer-edl doesn't seek very well.  It can only seek to the beginning of a VOBU, which is about every 0.5s.  I also had to tweak the timestamp display time to make it more accurate (which it should be), so mute should be accurate down to the frame level.  Also the beginning of a seek should be frame accurate, but not the end.  Note that you have to use the patched mplayer-edl for seeking to work at all, and for it to be frame accurate, for now.
 
-Also note that mplayer OSD has a bug where anything past the decimal point is off.  Use [mplayer-edl](https://sourceforge.net/projects/mplayer-edl/files/) version instead, which has slightly better accuracy.
-Also note that typically the OSD is about 0.2 seconds "late" so you should subtract that off it, too.  Again, use Use [mplayer-edl](https://sourceforge.net/projects/mplayer-edl/files/) version instead to be able to just use the timestamps.  Ping me if you want instructions on how to use it in Linux/OS X.
+## mplayer EDL ##
+mplayer edl's look like this (this is what is passed in, finally, to try and make it work):
+`100 105 1 # a mute
+110 110 0 # a skip
+115 120 0
+1030 1035 1`
+see [mplayer edl's](http://www.mplayerhq.hu/DOCS/HTML/en/edl.html)
+
+Also note that "mainlin" mplayer's OSD has a bug where anything past the decimal point is off.  Use [mplayer-edl](https://sourceforge.net/projects/mplayer-edl/files/) version instead, which has slightly better accuracy. Ping me if you want instructions on how to use it in Linux/OS X.
 
 Here is an image of the mplayer-edl play that tries to accomodate for these weirdnesses:
 
