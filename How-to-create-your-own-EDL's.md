@@ -20,22 +20,18 @@ There are a few other things you can have in there too.
 
 To create a new one, for a DVD, the steps typically look like this:
 
-open Sensible cinema with "{pc,mac}/advanced--edit create mode...bat"
+open Sensible cinema "pc" or "mac" folder: "advanced--edit create mode..."
 
 insert your DVD, click "Create new edit list for DVD" button (advanced/create mode).
 
-Then download a subtitle file for your movie, 
+Then download a subtitle file for your movie, and parse it for profanities.
 Basically download a subtitle file for your DVD from opensubtitles.org or the like (if you can figure out how to navigate their site)
 then use the "advanced create" mode and have it parse the subtitle for profanities, using the "parse srt" button
 
 Current problem with that button is that it's not super user friendly yet (hopes to be at some point), 
 requiring you to copy and paste values very carefully,
-and also when you synchronize the .srt file you can't actually do that easily with some DVD's that have a timestamp reset
-[[Detecting-mplayer-dvd-reset-times]]
 
-You can probably use the mplayer-edl-friendly player to coordinate the timestamps.
-
-That gets you going, then you watch it and add any other "questionable" scenes to your EDL.
+That should get you going, then you watch it and add any other "questionable" scenes to your EDL.
 
 For the rest of the buttons, just "mouse over"/"hover over" them for full descriptions of their potential uses.
 
@@ -46,14 +42,14 @@ If you want to understand timestamps more, see also [[Understanding Timestamps]]
 
 A few pointers:
 
-*  You can also generate your own (super accurate) subtitle .srt file from a DVD by using https://sourceforge.net/projects/guliverkli/files/VSRip (windows)
+*  You can also generate your own (super accurate) subtitle .srt file from a DVD by using https://sourceforge.net/projects/guliverkli/files/VSRip (windows) but it does take awhile to extract.
 * You can make several different "edit lists" per DVD, using different filenames.
     For example one might take out all profanity, and a second take out profanity and also remove all violence, or whatever.
     Basically different levels :)
 * You can also just watch a DVD (using any DVD player), and get timestamps that way, before creating an edit list.
-   You'll have to convert them using the "convert timestamp" button.
+   You'll have to convert them using the "convert timestamp from 30 fps to 29.97" button.
 * A good computer program for this is "smplayer" (the [ and ] keys control playback speed, and right and left, 
-   page up and page down buttons control seeking), and you can also turn on subtitles to help locate profanity.  
+   page up and page down buttons control seeking).
    See also the "tooltip" for the "convert timestamp" button.
 * Also note that you can rewatch the whole thing when you're done, just to double check and see 
   if you got all time signatures right (using "create DVD file on local hard drive" button).
@@ -62,8 +58,5 @@ A few pointers:
   You can even add timestamps there.
 * Also note that you don't need to "grab" the DVD to your hard drive at all to edit.  You can just 
    watch it in smplayer with 'on-screen-display' enabled (hit the o key several times)
-   You could also get a similar effect by setting up your EDL with its mplayer_dvd_splits http://goo.gl/yMfqX ,
-   then use math and smplayer's timestamps to get the right timestamps.  See also the tooltip to the "convert timestamp" button.
- You could ask on the mailing list if somebody else could do the EDL for you, or offer to pay somebody there, I guess.
  If you have watched a DVD with your hardware DVD player, then realize that the timestamps will probably be slightly off.
     The DVD player has timestamps in "30 fps" while we use the (slightly more accurate) 29.97 fps for the EDL's, so use the convert button there.
