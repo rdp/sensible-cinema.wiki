@@ -20,7 +20,7 @@ There are a few other things you can have in there too.
 
 To create a new one, for a DVD, the steps typically look like this:
 
-open Sensible cinema (with "advanced--edit create mode...bat")
+open Sensible cinema with "{pc,mac}/advanced--edit create mode...bat"
 
 insert your DVD, click "Create new edit list for DVD" button (advanced/create mode).
 
