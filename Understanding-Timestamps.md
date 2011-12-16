@@ -35,24 +35,25 @@ Here is an image of the mplayer-edl play that tries to accomodate for these weir
 
 ![edl_high_accurate](edl_high_accurate.png)
 
-Hardware/commercial DVD players typically display the "DVD" 30fps timestamp.  Some are a bit tricky, though.  Some of them will calculate the display time "since the last seek occurred" so if you watch a movie straight from beginning to end, they *will* display the 29.97 fps total time.  But if you ever seek once, you're hosed and it will reset to the 30 fps time.  Typically most display the 30 fps timestamp all the way through.  So timestamps you get from your DVD player will need to be converted to 29.97 fps.
+Hardware/commercial DVD players typically display the "DVD" 30fps timestamp.  Some are a bit tricky, though.  Some of them will calculate the display time "since the last seek occurred" so if you watch a movie straight from beginning to end, they *will* display the 29.97 fps total time.  But if you ever seek once, you're hosed and it will reset to the 30 fps time.  Typically most display the 30 fps timestamp all the way through.  So timestamps you get from your DVD player will need to be converted to 29.97 fps, but only after doing a local seek to make sure that it's displaying the 30 fps timestamp.
 
-Sensible Cinema assumes that timestamps are relative to the start of the DVD's mpeg stream, and in 29.97 fps. Sometimes people will want to perform edits on a file instead.  In this case one has to coordinate between the two (DVD and file).  What happens is that in the DVD itself, the mpeg video will sometimes begin at, say, its timestamp 0.28s (I don't know why, but that's what it does).  This means that if you have a file version of DVD, its timestamps will be off by 0.3s.  So accomodate for this discrepancy, in the EDL you can note the DVD's starting offset, ex:
+Sensible Cinema assumes that timestamps are relative to the start of the DVD's mpeg stream, and are in 29.97 fps. Sometimes people will want to perform edits on a file instead.  In this case one has to coordinate between the two (DVD and file).  What happens is that in the DVD itself, the mpeg video will sometimes begin at, say, around timestamp 0.28s (I don't know why, but it typically does, and the number varies from DVD to DVD).  This means that if you have a file version of a DVD, the file timestamps will be different than the DVD timestamps by 0.28s.  So accomodate for this discrepancy, in the EDL you can note the DVD's starting offset, ex:
 
  "dvd_start_offset" => "0.28"
 
 You can get the number to put here via the "display information about current DVD" button. 
 
+Also in order to get the "mplayer-medium-EDL" to work most precisely, you'll want to add this value as well, so that it can calculate itself against the start offset:
+
+  "dvd_nav_packet_offset" => [0.866667, 0.944217]
+
+This is just a reading from the beginning of the DVD telling us where the MPEG stream is relative to where the DVD says it is.
+
 ## Higher Precision
 
-One way to obtain higher precision is to enable the OSD (on screen display), then, when you get to a part you want to edit, move it into slow motion, or use the '.' key to advance it frame by frame and pinpoint problems.  Remember you'll probably want your edit to "start" the frame before the "problem" point, so that when it plays back it will catch it right, so subtract a frame's worth of time, about 0.04s.
+One way to obtain higher precision is to enable the OSD (on screen display which has the current timestamps--use the 'o' key), then, when you get to a part you want to edit, move it into slow motion, or use the '.' key to advance it frame by frame and pinpoint problems.  You can also hit the "preferences" button and set your "buffer" time to 0, so that it gives you a closer accuracy to what you'll be hearing/playing back.  Note that this "buffer" time is only used in "normal" mode so any editing you do in advanced mode always has it set to 0, to allow for more precise editing.
 
-If you want highest precision, one way is by doing "file-based" editing.  "Grab" your title to your hard drive somehow, then set
+## Feedback
 
- "dvd_start_offset" => "0.00"
-
-(temporarily to zero--typically SC subtracts this number from each edit, but since you're using it to edit with, you probably just want it straight), and then using the "Show options with local intermediary file" button which allows you to add edits and test them, on that file.  This way you can get razor-sharp precision, since there is no wish-washy stuff, like mplayer's EDL's have.  Eventually someone should probably lookup the correct dvd_start_offset, and then add that much time to all the starting/ending times, so that people can also watch the DVD (straight) edited, as well.  Since the default playback is so generous with its timing (it adds a large buffer around each edit list entry), you might not even have to do that (it adds a full second to the start of each edit, currently, just in case, since mplayer has poor response sometimes to EDL's).
-
-Another way for "good precision" is to use the OSD that says "mplayer-high-accuracy" then use the '.' key to step frame by frame through your "questionable" scene to detect exactly when things start and end.
-
-After you're done with an EDL, submit/upload it to us so others can share/benefit from it :)
+After you're done with an EDL, please submit/upload it to us so others can share/benefit from it :)
+Also any feedback/questions is welcome.
