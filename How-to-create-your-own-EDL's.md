@@ -25,13 +25,13 @@ open Sensible cinema "pc" or "mac" folder: "advanced--edit create mode..."
 insert your DVD, click "Create new edit list for DVD" button (advanced/create mode).
 
 Then download a subtitle file for your movie, and parse it for profanities.
-Basically download a subtitle file for your DVD from opensubtitles.org or the like (if you can figure out how to navigate their site)
-then use the "advanced create" mode and have it parse the subtitle for profanities, using the "parse srt" button
+Basically download a subtitle file for your DVD from opensubtitles.org or the like (if you can figure out how to navigate their site--or google search for "en 1cd [movie name]").
+then use the "advanced create" mode and have it parse the subtitle for profanities, using the "parse srt" button.  Copy that information into your EDL for that DVD.
 
 Current problem with that button is that it's not super user friendly yet (hopes to be at some point), 
 requiring you to copy and paste values very carefully,
 
-That should get you going, then you watch it and add any other "questionable" scenes to your EDL.
+That should get you going, then you watch it and add any other "questionable" scenes to your EDL.  [Kids in Mind](http://www.kids-in-mind.com/) Also has very detailed lists which I think go in chronological order, so you could use those to detect questionable scenes.
 
 For the rest of the buttons, just "mouse over"/"hover over" them for full descriptions of their potential uses.
 
