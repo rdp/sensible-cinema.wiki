@@ -2,7 +2,8 @@ Welcome to the Sensible Cinema wiki.
 
 The main download page can be found "here":http://rogerdpack.t28.net/sensible-cinema/
 
-[[How-to-create-your-own-EDL's]] Is the how to for creating EDL's
+[[How-to-create-your-own-EDL's]] Is the how to for creating new EDL's (Edit Files) for DVD's or files.
+
 [[Understanding Timestamps]] describes the various players with their (sometimes slightly different) timestamps
 
 See also some more "documentation":https://github.com/rdp/sensible-cinema/blob/master/documentation
