@@ -6,4 +6,7 @@ The main download page can be found "here":http://rogerdpack.t28.net/sensible-ci
 
 [[Understanding Timestamps]] describes the various players with their (sometimes slightly different) timestamps
 
-See also some more "documentation":https://github.com/rdp/sensible-cinema/blob/master/documentation
+See also some further "documentation":https://github.com/rdp/sensible-cinema/blob/master/documentation
+
+Also [[YouTube-Edited-List]] for list of some edited youtube's for playback.
+
