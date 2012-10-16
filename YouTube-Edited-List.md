@@ -8,7 +8,7 @@ Here it is:
 
 Here's an example, only plays the first 10 seconds (basically, the trick is to skip from 'stop time' to the very end:
 
-<http://rogerdpack.t28.net/youtube_edl/yo?skip_start=10&skip_end=1000000&youtube_video_id=9bZkp7q19f0>
+<http://rogerdpack.t28.net/youtube_edl/yo?skip_start=10&skip_end=1000000&youtube_video_id=ylLzyHk54Z0>
 
 Demo with some "muted" and "skipped" sections:
 
