@@ -1,6 +1,6 @@
 Here it is:
 
-[Gangnam Style](http://rogerdpack.t28.net/youtube_edl/yo?skip_start=112&skip_end=123&youtube_video_id=9bZkp7q19f0)
+[Gangnam Style](http://rogerdpack.t28.net/youtube_edl/yo?skip_start=112&skip_end=123&skip_start=2:48&skip_end=2:59&skip_start=1:27&skip_end=1:40.5&skip_start=3:23&skip_end=3:30&youtube_video_id=9bZkp7q19f0&loop=1)
 
 # Instructions
 
@@ -16,4 +16,3 @@ Demo with some "muted" and "skipped" sections:
 
 Here's how to endless loop:
 <http://rogerdpack.t28.net/youtube_edl/yo?youtube_video_id=ylLzyHk54Z0&loop=1>
-
