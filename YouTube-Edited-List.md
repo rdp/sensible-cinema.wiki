@@ -2,8 +2,8 @@ Here it is:
 
 [Gangnam Style](http://rogerdpack.t28.net/youtube_edl/yo?skip_start=1:52&skip_end=2:03&skip_start=2:48&skip_end=2:59&skip_start=1:27&skip_end=1:43&skip_start=3:21&skip_end=3:31&youtube_video_id=9bZkp7q19f0&loop=1)
 
-JRfuAukYTKg
-[David Guetta Titanium](http://rogerdpack.t28.net/youtube_edl/yo?youtube_video_id=9bZkp7q19f0&loop=1) Just here so I don't have to see the annoying ads to the left and right borders...
+
+[David Guetta Titanium](http://rogerdpack.t28.net/youtube_edl/yo?youtube_video_id=JRfuAukYTKg&loop=1) Just here so I don't have to see the annoying ads to the left and right borders...plus it can repeat :)
 
 # Instructions
 
