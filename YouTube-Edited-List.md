@@ -8,7 +8,7 @@ Demo with 2 "muted" and "skipped" sections:
 
 <http://test.freeldssheetmusic.org/youtube_edl/control_youtube?mute_start=2&mute_end=7&skip_start=10&skip_end=20&mute_start=25&mute_end=30&skip_start=30&skip_end=35&youtube_video_id=ylLzyHk54Z0>
 
-Here's how to endless loop:
+Here's how to endless loop (currently broken, ping me if you want this fixed or not, or want other features added, it currently uses the "chromeless" youtube player):
 <http://test.freeldssheetmusic.org/youtube_edl/control_youtube?youtube_video_id=BPDYFt1pYxk&loop=1>
 
 [David Guetta Titanium Endless Loop](http://test.freeldssheetmusic.org/youtube_edl/control_youtube?youtube_video_id=JRfuAukYTKg&loop=1) Just here so I don't have to see the annoying ads to the left and right borders...plus it can repeat :)
