@@ -9,10 +9,6 @@ Here it is:
 
 ### How to play youtube with a stop time:
 
-Here's an example, only plays the first 10 seconds (basically, the trick is to skip from 'stop time' to the very end:
-
-<http://rogerdpack.t28.net/youtube_edl/yo?skip_start=10&skip_end=1000000&youtube_video_id=ylLzyHk54Z0>
-
 Demo with some "muted" and "skipped" sections:
 
 <http://rogerdpack.t28.net/youtube_edl/yo?mute_start=2&mute_end=7&skip_start=10&skip_end=20&mute_start=25&mute_end=30&youtube_video_id=ylLzyHk54Z0>
