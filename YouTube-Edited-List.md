@@ -1,8 +1,12 @@
 # Instructions
 
-Demo with some "muted" and "skipped" sections:
+Demo with 1 "muted" section:
 
-<http://test.freeldssheetmusic.org/youtube_edl/control_youtube?mute_start=2&mute_end=7&skip_start=10&skip_end=20&mute_start=25&mute_end=30&youtube_video_id=ylLzyHk54Z0>
+<http://test.freeldssheetmusic.org/youtube_edl/control_youtube?mute_start=2&mute_end=7&youtube_video_id=ylLzyHk54Z0>
+
+Demo with 2 "muted" and "skipped" sections:
+
+<http://test.freeldssheetmusic.org/youtube_edl/control_youtube?mute_start=2&mute_end=7&skip_start=10&skip_end=20&mute_start=25&mute_end=30&skip_start=30&skip_end=35&youtube_video_id=ylLzyHk54Z0>
 
 Here's how to endless loop:
 <http://test.freeldssheetmusic.org/youtube_edl/control_youtube?youtube_video_id=ylLzyHk54Z0&loop=1>
