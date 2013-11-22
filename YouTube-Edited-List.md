@@ -15,7 +15,7 @@ Here's an example, only plays the first 10 seconds (basically, the trick is to s
 
 Demo with some "muted" and "skipped" sections:
 
-<http://rogerdpack.t28.net/youtube_edl/yo?mute_start=2&mute_end=7&skip_start=10&skip_end=20&youtube_video_id=ylLzyHk54Z0>
+<http://rogerdpack.t28.net/youtube_edl/yo?mute_start=2&mute_end=7&skip_start=10&skip_end=20&mute_start=25&mute_end=30&youtube_video_id=ylLzyHk54Z0>
 
 Here's how to endless loop:
 <http://rogerdpack.t28.net/youtube_edl/yo?youtube_video_id=ylLzyHk54Z0&loop=1>
