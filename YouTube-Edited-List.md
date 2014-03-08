@@ -1,5 +1,7 @@
 # Instructions
 
+Source code: https://github.com/rdp/freeldssheetmusic.org/blob/master/app/controllers/youtube_edl_controller.rb
+
 Demo with 1 "muted" section:
 
 <http://test.freeldssheetmusic.org/youtube_edl/control_youtube?mute_start=2&mute_end=7&youtube_video_id=ylLzyHk54Z0>
