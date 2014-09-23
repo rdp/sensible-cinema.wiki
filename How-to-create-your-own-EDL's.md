@@ -19,6 +19,7 @@ You can see additional examples in the "edit decision list/dvds" folder: https:/
 There are a few other things you can have in there too.
 
 To create a new EDL (for a DVD) the steps typically look like this:
+
 1. Open Sensible Cinema in "advanced--edit create mode..."
 2. Insert your DVD.
 3. Click "Create new edit list for DVD" button (advanced/create mode).
