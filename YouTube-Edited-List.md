@@ -1,6 +1,8 @@
 # Instructions
 
-Source code: https://github.com/rdp/freeldssheetmusic.org/blob/master/app/controllers/youtube_edl_controller.rb
+Current source code: https://github.com/rdp/freeldssheetmusic.org/blob/master/app/controllers/youtube_edl_controller.rb
+
+Original source from demo on this page 2012/2013: https://github.com/rdp/sensible-cinema/tree/master/www/youtube_edl
 
 Demo with 1 "muted" section:
 
